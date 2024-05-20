@@ -211,7 +211,7 @@
 
 /*** About ***/
 #about .years .display-1 {
-    font-size: 10rem;
+    /* font-size: 10rem; */
     line-height: 9rem;
 }
 
@@ -297,6 +297,13 @@
 .portfolio-item:hover .portfolio-btn {
     opacity: 1;
     padding-bottom: 30px !important;
+}
+
+
+.portfolio-img video {
+    width: 100%;
+    height: 100%;
+    display: block;
 }
 
 
