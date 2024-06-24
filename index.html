@@ -85,7 +85,7 @@
                     <div class="typed-text d-none">Full-Stack Developer, Angular Developer, Java Developer, Spring-boot
                         Developer, Front-End Developer, NestJs Developer, Ionic-Native Developer </div>
                     <div class="d-flex align-items-center pt-5">
-                        <a id="downloadLink" href="resume/jaswanth_darapaneni_fullstack.pdf"
+                        <a id="downloadLink" href="resume/Jaswanth_darapaneni_fullstack.docx"
                             class="btn btn-primary py-3 px-4 me-5">Download CV</a>
                     </div>
                 </div>
@@ -394,17 +394,17 @@
                                     <h6 class="mb-0">SRI VENKATESWARA UNIVERSITY</h6>
                                 </div>
                                 <div class="col-sm-6">
-                                    <h5>BACHULAR OF COMPUTER APPLICATIONS</h5>
+                                    <h5>BACHELAR OF COMPUTER APPLICATIONS</h5>
                                     <hr class="text-primary my-2">
                                     <p class="text-primary mb-1">2018 - 2021</p>
                                     <h6 class="mb-0">SRI VENKATESWARA UNIVERSITY</h6>
                                 </div>
-                                <div class="col-sm-6">
+                                <!-- <div class="col-sm-6">
                                     <h5>INTERMEDIATE</h5>
                                     <hr class="text-primary my-2">
                                     <p class="text-primary mb-1">2015 - 2017</p>
                                     <h6 class="mb-0">State Board Of Intermediate Education</h6>
-                                </div>
+                                </div> -->
 
                             </div>
                         </div>
@@ -432,7 +432,7 @@
                     </ul>
                 </div>
             </div>
-            <div class="row g-4 portfolio-container wow fadeInUp" data-wow-delay="0.1s">
+            <div class="row g-4 portfolio-container " >
                 <div class="col-lg-4 col-md-6 portfolio-item second">
                     <div class="portfolio-img rounded overflow-hidden" style=" height: 340px;">
                         <!-- <img class="img-fluid" src="img/project-1.jpg" alt="">
@@ -440,7 +440,7 @@
                             <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="/img/project-1.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                             <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href=""><i class="fa fa-link"></i></a>
                         </div> -->
-                        <video class="img-fluid" autoplay loop muted playsinline>
+                        <video class="img-fluid" autoplay loop muted playsinline preload="auto">
                             <source src="projects/chat.webm" type="video/webm">
                             Your browser does not support the video tag.
                         </video>
@@ -456,14 +456,14 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 portfolio-item first">
-                    <div class="portfolio-img rounded overflow-hidden" style=" height: 340px;">
+                    <div class="portfolio-img rounded overflow-hidden" style="height: 340px">
                         <!-- <img class="img-fluid" src="img/project-2.jpg" alt="">
                         <div class="portfolio-btn">
                             <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/project-2.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                             <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href=""><i class="fa fa-link"></i></a>
                         </div> -->
-                        <video class="img-fluid" autoplay loop muted playsinline>
-                            <source src="projects/resto.webm" type="video/webm">
+                        <video class="img-fluid" autoplay loop muted playsinline preload="auto">
+                            <source src="projects/resto.webm" type="video/webm" >
                             Your browser does not support the video tag.
                         </video>
                         <div class="portfolio-btn">
@@ -485,7 +485,7 @@
                             <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/project-3.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
                             <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href=""><i class="fa fa-link"></i></a>
                         </div> -->
-                        <video class="img-fluid" autoplay loop muted playsinline>
+                        <video class="img-fluid" autoplay loop muted playsinline preload="auto">
                             <source src="projects/carwash.webm" type="video/webm">
                             Your browser does not support the video tag.
                         </video>
@@ -553,9 +553,9 @@
             </div>
             <div class="row g-5">
                 <div class="col-lg-5 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <p class="mb-2">My Address:</p>
-                    <h3 class="fw-bold">Srikalahasti , Gandi Street , 517644 </h3>
-                    <hr class="w-100">
+                    <!-- <p class="mb-2">My Address:</p>
+                    <h3 class="fw-bold">Srikalahasti , Gandi Street , 517644 </h3> -->
+                    <!-- <hr class="w-100"> -->
                     <p class="mb-2">Call me:</p>
                     <h3 class="fw-bold">+91 8688175159</h3>
                     <hr class="w-100">
@@ -576,7 +576,7 @@
                     </div>
                 </div>
                 <!-- under Process -->
-                <div class="col-lg-7 col-md-6 wow fadeInUp UDP" data-wow-delay="0.5s">
+                <!-- <div class="col-lg-7 col-md-6 wow fadeInUp UDP" data-wow-delay="0.5s">
                     <p class="mb-4">Email Sending Is Under Development.</p>
                     <form>
                         <div class="row g-3">
@@ -611,7 +611,7 @@
                             </div>
                         </div>
                     </form>
-                </div>
+                </div> -->
             </div>
         </div>
     </div>
@@ -653,7 +653,7 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
-    <script>
+    <!-- <script>
         document.querySelector("form").addEventListener("submit", function (event) {
             event.preventDefault();
             fetch("server.php", {
@@ -667,7 +667,15 @@
                 .catch(error => {
                     console.error("Error:", error);
                 });
-        });</script>
+        });</script> -->
+        <script>
+            window.addEventListener('load', () => {
+                const videos = document.querySelectorAll('video');
+                videos.forEach(video => {
+                    video.load();
+                });
+            });
+        </script>
 
     <script>
         function closeNavbar() {
