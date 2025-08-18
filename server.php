@@ -13,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $mailBody .= "Subject: $subject\n";
     $mailBody .= "Message:\n$message";
     // mail($to,$subject, $message,$headers)
-    echo "{$name,$email}"
+    // echo "{$name,$email}"
     if (mail($to, "Contact Form Submission", $mailBody, $headers)) {
         echo "Message sent successfully!";
     } else {
