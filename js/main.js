@@ -59,6 +59,8 @@
 
     // Typed Initiate
     if ($('.typed-text-output').length == 1) {
+        
+        document.getElementsByClassName("typed-text")[0].innerText = "Full Stack Developer, Spring Boot Developer, React Developer, Angular Developer, Java Developer, Front-End Developer, NestJs Developer, Ionic Native Developer";
         var typed_strings = $('.typed-text').text();
         var typed = new Typed('.typed-text-output', {
             strings: typed_strings.split(', '),
