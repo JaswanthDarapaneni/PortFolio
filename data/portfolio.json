@@ -1,0 +1,179 @@
+{
+  "name": "Jaswanth Darapaneni",
+  "headline": "Java Full Stack Developer",
+  "titles": [
+    "Java Full Stack Developer",
+    "Angular Developer",
+    "Spring Boot Developer",
+    "Microservices Developer"
+  ],
+  "summary": "Full Stack Developer with 3 years of experience building scalable web applications. I work across Java 17/21, Spring Boot and microservices on the backend, and Angular and React on the frontend, with working knowledge of Apache Kafka, Docker and Kubernetes.",
+  "location": "Andhra Pradesh, India",
+  "email": "jaswanthdarapaneni19@gmail.com",
+  "phone": "+91 8688175159",
+  "resumeUrl": "https://docs.google.com/document/d/1y7PxT3CV5Ls5C4daHZECfOAbWh3-ug4ui9Z7CdCCotc/edit?usp=sharing",
+  "profileImage": "img/profile7.jpg",
+  "theme": {
+    "accent": "#6366f1",
+    "accent2": "#22d3ee"
+  },
+  "sections": {
+    "about": true,
+    "skills": true,
+    "experience": true,
+    "education": true,
+    "projects": true,
+    "contact": true
+  },
+  "traits": [
+    "Problem solving",
+    "Collaboration across Agile teams",
+    "Quick to adapt to new frameworks"
+  ],
+  "social": [
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/jaswanth-darapaneni-170a08231" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/Jaswanthkrish1" },
+    { "label": "WhatsApp", "icon": "whatsapp", "url": "https://api.whatsapp.com/send?phone=8688175159" }
+  ],
+  "skillGroups": [
+    { "name": "Frontend", "weight": 25, "skills": ["Angular 17 (Standalone)", "React.js", "RxJS", "TypeScript", "HTML5 & CSS3"] },
+    { "name": "Backend", "weight": 25, "skills": ["Java 8–21", "Spring Boot", "Node.js (Express)", "REST APIs", "GraphQL"] },
+    { "name": "Databases", "weight": 15, "skills": ["MySQL", "PostgreSQL", "MongoDB", "Redis"] },
+    { "name": "Architecture & Messaging", "weight": 15, "skills": ["Microservices", "Event-Driven Design", "Apache Kafka", "AWS SNS / SQS"] },
+    { "name": "Cloud & DevOps", "weight": 12, "skills": ["AWS (EC2)", "Docker", "Kubernetes", "Jenkins CI/CD"] },
+    { "name": "Testing", "weight": 8, "skills": ["JUnit", "Mockito", "Jest", "Jasmine / Karma"] }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer (Angular + Java)",
+      "company": "DXC Technology",
+      "client": "Client (Confidential)",
+      "domain": "Insurance",
+      "start": "2025-12",
+      "end": null,
+      "highlights": [
+        "Built reusable Angular components and integrated them with REST APIs using HttpClient.",
+        "Implemented route guards backed by RBAC APIs to enforce role-based navigation.",
+        "Added skeleton loaders and empty-state views to data-heavy screens to reduce perceived wait times."
+      ],
+      "tech": ["Angular", "RxJS", "REST APIs", "Java"]
+    },
+    {
+      "role": "Java Full Stack Developer",
+      "company": "MMT Soft Tech",
+      "client": "Client (Confidential)",
+      "domain": "Learning Management",
+      "start": "2024-06",
+      "end": "2025-11",
+      "highlights": [
+        "Built microservices with Spring Boot on Java 17/21, using Streams, Lambdas and Optional.",
+        "Secured services with Spring Security and JWT, enforcing RBAC on APIs and Angular route guards.",
+        "Containerised services with Docker and deployed them to Kubernetes; added Redis caching to cut redundant calls.",
+        "Maintained Jenkins CI/CD pipelines and monitoring with AWS CloudWatch."
+      ],
+      "tech": ["Spring Boot", "Java","Kafka", "Docker", "Kubernetes", "Redis", "Angular"]
+    },
+    {
+      "role": "Full Stack Developer",
+      "company": "Aceonics IT Solutions",
+      "client": "Client (Confidential)",
+      "domain": "Manufacturing",
+      "start": "2023-07",
+      "end": "2024-01",
+      "highlights": [
+        "Delivered a production-tracking platform using Spring Boot, GraphQL and Angular.",
+        "Built stage-level JWT authentication and authorization with Spring Security.",
+        "Developed Angular dashboards fed by GraphQL queries, supporting a reported 30% gain in productivity."
+      ],
+      "tech": ["Spring Boot", "GraphQL", "Angular", "Node.js", "JWT"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master's in Information Technology (MBA IT)",
+      "school": "Sri Venkateswara University",
+      "period": "2021 – 2023",
+      "score": "70%"
+    },
+    {
+      "degree": "Bachelor's in Computer Applications (BCom CA)",
+      "school": "Sri Venkateswara University / Oxford Degree College, Srikalahasti",
+      "period": "2018 – 2021",
+      "score": "70%"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Blogify",
+      "category": "fullstack",
+      "description": "A blogging platform where users write, read and explore posts.",
+      "tech": ["Angular", "Node.js (Express)", "MongoDB", "JWT"],
+      "image": "img/home.png",
+      "liveUrl": "https://blogify-delta.vercel.app/home",
+      "repoUrl": ""
+    },
+    {
+      "title": "Open Source Contribution",
+      "category": "fullstack",
+      "description": "Contribution to an open-source full-stack project.",
+      "tech": ["React.js", "Node.js (Express)", "MongoDB"],
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "title": "Chat App",
+      "category": "fullstack",
+      "description": "Real-time chat application (native UI branch).",
+      "tech": [],
+      "video": "projects/chat.webm",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Jaswanthkrish1/chatApp/tree/native_ui"
+    },
+    {
+      "title": "Restaurant App",
+      "category": "fullstack",
+      "description": "Restaurant web application with a live frontend.",
+      "tech": [],
+      "video": "projects/resto.webm",
+      "liveUrl": "https://frontend-4d3fd.web.app/home",
+      "repoUrl": "https://github.com/Jaswanthkrish1/inventary"
+    },
+    {
+      "title": "Car Wash Platform",
+      "category": "fullstack",
+      "description": "Car wash booking platform with a Node.js backend.",
+      "tech": [],
+      "video": "projects/carwash.webm",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Jaswanthkrish1/backend-CarWash-Web"
+    },
+    {
+      "title": "Microservices Architecture",
+      "category": "backend",
+      "description": "Microservices built with REST APIs and Spring Boot.",
+      "tech": ["Spring Boot", "Microservices", "REST"],
+      "image": "img/microservice.jpg",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Jaswanthkrish1/backend-CarWash-Web"
+    },
+    {
+      "title": "Express REST API with MongoDB",
+      "category": "backend",
+      "description": "CRUD REST API built with Express and MongoDB.",
+      "tech": ["Node.js (Express)", "MongoDB"],
+      "image": "img/curd.jpg",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Jaswanthkrish1/ExpressAPIwithMongo"
+    },
+    {
+      "title": "Spring Boot CRUD with MongoDB",
+      "category": "backend",
+      "description": "CRUD REST API built with Spring Boot and MongoDB.",
+      "tech": ["Spring Boot", "MongoDB", "REST"],
+      "image": "img/restapi1.jpg",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Jaswanthkrish1/SpringBootcrudWithMongodb"
+    }
+  ]
+}
