@@ -60,7 +60,7 @@
     // Typed Initiate
     if ($('.typed-text-output').length == 1) {
         
-        document.getElementsByClassName("typed-text")[0].innerText = "Full Stack Developer, Spring Boot Developer, React Developer, Angular Developer, Java Developer, Front-End Developer, NestJs Developer, Ionic Native Developer";
+        document.getElementsByClassName("typed-text")[0].innerText = "Java Full Stack Developer, Angular Developer, Spring Boot Developer, Microservices Developer, Full Stack Developer";
         var typed_strings = $('.typed-text').text();
         var typed = new Typed('.typed-text-output', {
             strings: typed_strings.split(', '),
